@@ -1,0 +1,13 @@
+{
+  "schema": [
+    "sub",
+    "exp",
+    "iss",
+    "aud"
+  ],
+  "used": [
+    "sub",
+    "exp",
+    "iss"
+  ]
+}
